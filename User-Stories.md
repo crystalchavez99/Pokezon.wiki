@@ -3,7 +3,7 @@
 * R: As a logged in user, I want to be able to view items saved in my cart so I can keep track of what I am buying.
 * U: As a logged in user, I want to be able to edit the quality/quantity of items I will be purchasing.
 * D: As a logged in user, I want to be able to delete the items that I don't want form my cart.
-# Product Listings
+# Item Listings
 * C: As a logged in user, I want to be able to create a listing of an item to sell.
 * R: As a logged in user, I want to be able to view items people are selling.
 * U: As a logged in user, I want to be able to edit the item that I am listing.
