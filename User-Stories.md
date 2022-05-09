@@ -1,7 +1,3 @@
-# User / Profile
-* C: As a new user, I'd like to be able to sign up for an account so that I can start organizing myself and my team.
-* R: I want to be able to view my profile and other profiles within the site.
-* U: As a logged in user, I want to be able to edit my profile information.
 # Shopping Cart
 * C: As a logged in user, I want to be able to add a product to my cart form the item pages to keep track of item I want to purchase.
 * R: As a logged in user, I want to be able to view items saved in my cart so I can keep track of what I am buying.
@@ -17,3 +13,6 @@
 * R: As a logged in user, I want to be able to read all the reviews of an item to determine whether good or bad.
 * U: As a logged in user, I want to be able to edit the review that I made in the case of any changes.
 * D: As a logged in user, I want to be able to delete the review that I made.
+# Profile
+* R: I want to be able to view my profile and other profiles within the site.
+* U: As a logged in user, I want to be able to edit my profile information.
