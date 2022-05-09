@@ -6,10 +6,10 @@
 * Users can't use certain features without logging in.
 
 # Main 2 Feature Full CRUD
-### Shopping Cart
-* Logged in users can add to a Shopping cart.
-* Logged in users can edit and delete items from own Shopping cart.
-* Only current logged in users can view their own Shopping cart.
+### Reviews
+* Logged in users can create a review on a item.
+* Logged in users can edit and delete their own review .
+* All users can view reviews on a item.
 ### Item Listing
 * Logged in users can create a listing on a item.
 * Logged in users can edit and delete their own listing .
@@ -18,7 +18,7 @@
 ### Profile
 * All users can view the profile of another user.
 * Only current logged in users can edit their own profile.
-### Reviews
-* Logged in users can create a review on a item.
-* Logged in users can edit and delete their own review .
-* All users can view reviews on a item.
+### Shopping Cart
+* Logged in users can add to a Shopping cart.
+* Logged in users can edit and delete items from own Shopping cart.
+* Only current logged in users can view their own Shopping cart.
