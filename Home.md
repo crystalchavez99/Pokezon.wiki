@@ -1,4 +1,4 @@
-# Welcome to the E-Poke-Mart wiki!
+# Welcome to the Pokezon wiki!
 ***
 ## [Database Schema](https://github.com/crystalchavez99/E-Poke-Mart/wiki/Database-Schema)
 Schema of the PostgreSQL database.
