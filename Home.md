@@ -1,7 +1,7 @@
 # Welcome to the E-Poke-Mart wiki!
 ***
 ## [Database Schema](https://github.com/crystalchavez99/E-Poke-Mart/wiki/Database-Schema)
-Schema of the PostgresQL database.
+Schema of the PostgreSQL database.
 
 ## [Feature List](https://github.com/crystalchavez99/E-Poke-Mart/wiki/Feature-List)
 List of features needed for the minimum viable product, MVP.
