@@ -13,8 +13,12 @@
 * Logged in users can delete from their shopping cart.
 ### Item Listing (Full Crud)
 * Logged in users can create a item listing.
-* Logged in users can read all posted item listings.
+* Anyone can read all posted item listings.
 * Logged in users can update their item listings.
 * Logged in users can delete their item listings.
 ### Reviews 
+* Logged in users can create a review of an item.
+* Anyone can read the reviews of an item.
+* Logged in users can update their reviews.
+* Logged in users can delete their reviews.
 ### Profile
