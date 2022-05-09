@@ -4,8 +4,8 @@
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
 * Users can't use certain features without logging in.
-* Logged in users are directed to their profile page.
-* Logged out users are directed to the home page.
+* Logged in users are directed to the home page.
+* Logged out users are directed to the splash page.
 ### Shopping Cart (Full Crud)
 * Logged in users can add to shopping cart.
 * Logged in users can read their shopping cart.
